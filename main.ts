@@ -5,7 +5,8 @@
 // December (Farside data reported Dec 15), following the Fed's 25bp hike.
 // Next Friday is Dec 25 (Christmas Day): ETF desks closed, thin liquidity,
 // so continued pre-holiday redemption selling should weigh more per dollar.
-// Call: $42,850, about 5.5% below the Dec 15 print.
+// Call: $42,850, about 5.5% below the Dec 15 print. Revised after run:
+// keep the number, tighten reason to fit one line with date explicit.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
